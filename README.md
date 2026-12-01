@@ -107,3 +107,37 @@ Automatic-Solar-Panel-Cleaning-System/
 │   └── project_details.md
 └── images/
 ```
+
+## Project Gallery
+
+The following photographs show the development and implementation of the Automatic Solar Panel Cleaning System.
+
+![Project Photo 1](images/IMG_5743.jpeg)
+
+![Project Photo 2](images/IMG_5744.jpeg)
+
+![Project Photo 3](images/IMG_5745.jpeg)
+
+![Project Photo 4](images/IMG_5746.jpeg)
+
+![Project Photo 5](images/IMG_5747.jpeg)
+
+![Project Photo 6](images/IMG_5748.jpeg)
+
+![Project Photo 7](images/IMG_5749.jpeg)
+
+![Project Photo 8](images/IMG_5750.jpeg)
+
+![Project Photo 9](images/IMG_5751.jpeg)
+
+![Project Photo 10](images/IMG_5752.jpeg)
+
+![Project Photo 11](images/IMG_5753.jpeg)
+
+![Project Photo 12](images/IMG_5754.jpeg)
+
+![Project Photo 13](images/IMG_5755.jpeg)
+
+![Project Photo 14](images/IMG_5756.jpeg)
+
+![Project Photo 15](images/IMG_5757.jpeg)
