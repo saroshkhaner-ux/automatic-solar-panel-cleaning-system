@@ -141,3 +141,35 @@ The following photographs show the development and implementation of the Automat
 ![Project Photo 14](images/IMG_5756.jpeg)
 
 ![Project Photo 15](images/IMG_5757.jpeg)
+
+
+## Hardware Connections
+
+The ESP8266 NodeMCU acts as the main controller of the solar panel cleaning robot.
+
+| Component | ESP8266 NodeMCU Pin |
+|---|---|
+| L298N IN1 | D1 |
+| L298N IN2 | D2 |
+| L298N IN3 | D5 |
+| L298N IN4 | D6 |
+| Pump Relay IN | D7 |
+
+### Motor Driver Connections
+
+- Connect the two BO motors to the L298N motor output terminals.
+- Keep ENA and ENB jumpers fitted for full-speed operation.
+- Connect the motor driver's control inputs to the corresponding NodeMCU pins listed above.
+
+### Water Pump Connections
+
+- The water pump is controlled through a relay module.
+- Connect the relay input to D7.
+- Use a suitable external power supply for the pump.
+
+### Power Supply
+
+- Use suitable external supplies for the motors and water pump.
+- Ensure the required common ground connections are made.
+- Do not power motors or the pump directly from the ESP8266 GPIO pins.
+
